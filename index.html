@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <nav>
+                <h3 class="left">Kanban Board</h3>
+                <div>
+                    <button class="add-task-btn right">Add New Task</button>
+                </div>
+            </nav>
+            <section class="board">
+                    <div id="todo" class="task-column">
+                        <div class="heading">
+                            <div class="left">To-Do</div>
+                            <div class="count">0</div>
+                        </div>
+                    </div>
+                    <div id="in-progress" class="task-column ">
+                        <div class="heading">
+                            <div class="left">In-Progress</div>
+                            <div class="count">0</div>
+                        </div>
+                    </div>
+                    <div id="review" class="task-column">
+                        <div class="heading">
+                            <div class="left">Review</div>
+                            <div class="count">0</div>
+                            </div>
+                    </div>
+                    <div id="done" class="task-column">
+                        <div class="heading">
+                            <div class="left">Done</div>
+                            <div class="count">0</div>
+                        </div>
+                    </div>
+                    <div class="modal">
+                        <div class="bg"></div>
+                        <div class="center">
+                            <input class="task-title" type="text" placeholder="Task Title">
+                            <textarea class="task-description" placeholder="Task Description..."></textarea>
+                            <button class="add-new-task-btn">Add Task</button>
+                        </div>
+                    </div>
+            </section>    
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
